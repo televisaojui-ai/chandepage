@@ -29,7 +29,7 @@ export default function AfricanTeaDiabetesLandingPage() {
                 poster="/video-thumbnail.jpg"
               >
                 <source
-                  src="/document_5897663423725968377.mp4"
+                  src="/"
                   type="video/mp4"
                 />
                 Seu navegador não suporta vídeo.
